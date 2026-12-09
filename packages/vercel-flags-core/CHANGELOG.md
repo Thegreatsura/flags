@@ -1,5 +1,11 @@
 # @vercel/flags-core
 
+## 1.12.1
+
+### Patch Changes
+
+- [#703](https://github.com/vercel/flags/pull/703) [`fc5318d`](https://github.com/vercel/flags/commit/fc5318d505a4fb47b2229aeaaecda78aa0cd2e92) Thanks [@Schniz](https://github.com/Schniz)! - Update `@vercel/oidc` to version 5.
+
 ## 1.12.0
 
 ### Minor Changes
